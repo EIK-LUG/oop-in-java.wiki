@@ -9,8 +9,7 @@ Terminology:
 
 > Represents just one bit of data - 1 or 0, true or false.
 > Literals: true, false
-`
+``` haxe
 boolean correct = true;
 boolean invalid = false;
-`
-
+```
