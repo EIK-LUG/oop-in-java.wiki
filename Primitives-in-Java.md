@@ -54,14 +54,3 @@ short s = 0;
 char c1 = 'c';
 char c2 = 99;
 ```
-
-### char
-
-> Represents 16 bits of data, often as a 16bit Unicode character.
-
-> Literals: 'c', numbers in range 0 to 65535, 0bXXX, 0xXXX, 0XXX
-``` haxe
-//These two are actually equal
-char c1 = 'c';
-char c2 = 99;
-```
