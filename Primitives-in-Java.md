@@ -7,10 +7,61 @@ Terminology:
 
 ### boolean
 
-> Represents just one bit of data - 1 or 0, true or false.
+> Represents just one bit of data: 1 or 0, true or false.
 
 > Literals: true, false
 ``` haxe
 boolean correct = true;
 boolean invalid = false;
+```
+
+### byte
+
+> Represents 8 bits of data.
+
+> Literals: whole numbers in range -128 to 127, 0bXXX, 0xXXX, 0XXX
+``` haxe
+byte b = 0;
+```
+
+### char
+
+> Represents 16 bits of data, often as a 16bit Unicode character.
+
+> Literals: 'c', whole numbers in range 0 to 65535, 0bXXX, 0xXXX, 0XXX
+``` haxe
+//These two are actually equal
+char c1 = 'c';
+char c2 = 99;
+```
+
+### short
+
+> Represents 16 bits of data.
+
+> Literals: whole numbers in range -32768-32767, 0bXXX, 0xXXX, 0XXX
+``` haxe
+short s = 0;
+```
+
+### int
+
+> Represents 32 bits of data.
+
+> Literals: whole numbers in range 2147483647 to -2147483648, 0bXXX, 0xXXX, 0XXX
+``` haxe
+//These two are actually equal
+char c1 = 'c';
+char c2 = 99;
+```
+
+### char
+
+> Represents 16 bits of data, often as a 16bit Unicode character.
+
+> Literals: 'c', numbers in range 0 to 65535, 0bXXX, 0xXXX, 0XXX
+``` haxe
+//These two are actually equal
+char c1 = 'c';
+char c2 = 99;
 ```
